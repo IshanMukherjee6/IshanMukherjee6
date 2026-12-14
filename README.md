@@ -96,12 +96,12 @@ A Python data analysis project exploring how study hours, attendance, preparatio
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=IshanMukherjee6&show_icons=true&hide_border=true&rank_icon=github&bg_color=0D1117&title_color=A78BFA&icon_color=22D3EE&text_color=E5E7EB" alt="GitHub statistics"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=IshanMukherjee6&show_icons=true&hide_border=true&rank_icon=github&bg_color=0D1117&title_color=A78BFA&icon_color=22D3EE&text_color=FFFFFF" alt="GitHub statistics"/>
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IshanMukherjee6&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=E5E7EB" alt="Most used languages"/>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=IshanMukherjee6&hide_border=true&background=0D1117&ring=A78BFA&fire=F472B6&currStreakLabel=22D3EE&sideLabels=E5E7EB&dates=9CA3AF" alt="Contribution streak"/>
+<img src="https://streak-stats.demolab.com?user=IshanMukherjee6&hide_border=true&background=0D1117&ring=A78BFA&fire=F472B6&currStreakLabel=22D3EE&currStreakNum=FFFFFF&sideLabels=E5E7EB&sideNums=FFFFFF&dates=CBD5E1" alt="Contribution streak"/>
 
 </div>
 
