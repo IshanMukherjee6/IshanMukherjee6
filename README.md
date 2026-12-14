@@ -109,7 +109,7 @@ A Python data analysis project exploring how study hours, attendance, preparatio
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=IshanMukherjee6&bg_color=0D1117&color=E5E7EB&line=8B5CF6&point=22D3EE&area=true&area_color=7C3AED&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub activity graph"/>
+<img src="https://gitshine.com/graph?username=IshanMukherjee6&bg_color=0D1117&color=E5E7EB&line=8B5CF6&point=22D3EE&area=true&area_color=7C3AED&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub activity graph"/>
 
 </div>
 
