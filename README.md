@@ -9,8 +9,6 @@
   <a href="https://github.com/IshanMukherjee6?tab=repositories"><img src="https://img.shields.io/badge/Explore%20My%20Work-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Projects"/></a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=IshanMukherjee6&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS" alt="Profile views"/>
-
 </div>
 
 ---
