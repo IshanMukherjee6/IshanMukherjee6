@@ -6,7 +6,7 @@
 
 <p>
   <a href="https://github.com/IshanMukherjee6"><img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="https://github.com/IshanMukherjee6?tab=repositories"><img src="https://img.shields.io/badge/Explore%20My%20Work-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Projects"/></a>
+  <a href="https://github.com/IshanMukherjiee6?tab=repositories"><img src="https://img.shields.io/badge/Explore%20My%20Work-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Projects"/></a>
 </p>
 
 </div>
